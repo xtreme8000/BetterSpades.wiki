@@ -1,5 +1,3 @@
-# Linux
-
 First, clone the repository and install the requirements:
 
  - Install `libdeflate` either with your package manager, or directly from the [source](https://github.com/ebiggers/libdeflate)
