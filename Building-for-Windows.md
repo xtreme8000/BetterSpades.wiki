@@ -21,56 +21,23 @@ Both commands should return some version information.
 ### GLFW
 
 * Download the latest 32 bit Windows release from [here](https://github.com/glfw/glfw/releases)
-* Unzip the file and copy `lib-mingw/libglfw.a` to the `libs` folder in your BetterSpades source
+* Unzip the file and copy `lib-mingw/libglfw.a` to the `deps` folder in your BetterSpades source
 
 ### OpenAL
 
 * Download the latest binary release from [here](http://kcat.strangesoft.net/openal-binaries/)
-* Unzip the file and copy `libs/Win32/OpenAL32.lib` to the `libs` folder in your BetterSpades source
+* Unzip the file and copy `libs/Win32/OpenAL32.lib` to the `deps` folder in your BetterSpades source
 
 ### enet
 
 * Download the latest binary release from [here](http://enet.bespin.org/Downloads.html)
-* Unzip the file and copy `enet.lib` to the `libs` folder in your BetterSpades source
+* Unzip the file and copy `enet.lib` to the `deps` folder in your BetterSpades source
 
 ### libdeflate
 
 * Download the latest i686 binary release from [here](https://github.com/ebiggers/libdeflate/releases)
-* Unzip the file and copy `libdeflate.lib` to the `libs` folder in your BetterSpades source
-* Copy `libdeflate.h` to the `src` folder in your BetterSpades source
-
-### dr_wav
-
-* Download the source as a zip file from [here](https://github.com/mackron/dr_libs/)
-* Unzip the file and copy `dr_wav.h` to the `src` folder in your BetterSpades source
-* Rename the file from `dr_wav.h` to `dr_wav.c`
-* Open the file and change line 9 from `//     #define DR_WAV_IMPLEMENTATION` to just `#define DR_WAV_IMPLEMENTATION`
-
-### LodePNG
-
-* Download the source as a zip file from [here](https://github.com/lvandeve/lodepng)
-* Create a new folder `lodepng` in the `src` folder of your BetterSpades source
-* Unzip the file and copy `lodepng.h` and `lodepng.cpp` to the `lodepng` folder you just created
-* Rename the `lodepng.cpp` you just copied to `lodepng.c`
-
-### inih
-
-* Download the source as a zip file from [here](https://github.com/benhoyt/inih)
-* Unzip the file and copy `ini.c` and `ini.h` to the `src` folder in your BetterSpades source
-
-### parson
-
-* Download the source as a zip file from [here](https://github.com/kgabis/parson)
-* Unzip the file and copy `parson.c` and `parson.h` to the `src` folder in your BetterSpades source
-
-### http
-
-* Download the source as a zip file from [here](https://github.com/mattiasgustavsson/libs)
-* Unzip the file and copy `http.h` to the `src` folder in your BetterSpades source
-
-### resources
-
-Because state of copyright of 0.75 assets is unknown, you will need to get them [here](http://aos.party/bsresources.zip). Unzip the file and extract all contents to the `resources` folder in your BetterSpades source manually.
+* Unzip the file and copy `libdeflate.lib` to the `deps` folder in your BetterSpades source
+* Copy `libdeflate.h` to the `deps` folder in your BetterSpades source
 
 ## Building
 
@@ -80,11 +47,4 @@ Because state of copyright of 0.75 assets is unknown, you will need to get them 
 `mingw32-make`
 
 
-If everything went well, the client should be in the `build/bin/` subfolder.
-
-When starting `client.exe`, you will be greeted by a server list. Select a server on it to start playing!
-You can also start the client the same way as you did with the voxlap version by opening cmd and putting an `aos://` link in as the first argument:
-
-```
-client.exe -aos://16777343:32887 // Connects to a local server
-```
+If everything went well, the `client.exe` should be in the `build/BetterSpades/` subfolder.
